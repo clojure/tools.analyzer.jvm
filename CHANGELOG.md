@@ -6,6 +6,8 @@ Since tools.analyzer.jvm version are usually cut simultaneously with a tools.ana
   * Added support for Clojure 1.12 qualified methods (Class/.method, Class/method, Class/new)
   * Added :method-value AST node for method values in value position
   * Added :param-tags support for overload disambiguation in method values and host calls
+  * Updated deps
+  * Updated build infra
 * Release 1.3.3 on 5 Jan 2026
   * Bumped parent pom and dep versions
 * Release 1.3.2 on 17 Jan 2025
