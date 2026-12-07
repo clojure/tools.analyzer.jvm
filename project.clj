@@ -6,9 +6,9 @@
   :source-paths ["src/main/clojure"]
   :test-paths ["src/test/clojure"]
   :dependencies [[org.clojure/clojure "1.11.4"]
-                 [org.clojure/core.memoize "1.2.273"]
+                 [org.clojure/core.memoize "1.2.281"]
                  [org.clojure/tools.reader "1.6.0"]
-                 [org.clojure/tools.analyzer "1.2.1"]
-                 [org.ow2.asm/asm "9.9.1"]]
+                 [org.clojure/tools.analyzer "1.2.3"]
+                 [org.ow2.asm/asm "9.11.1"]]
   :repositories [["sonatype" "https://oss.sonatype.org/content/repositories/releases"]
                  ["snapshots" "https://oss.sonatype.org/content/repositories/snapshots"]])
